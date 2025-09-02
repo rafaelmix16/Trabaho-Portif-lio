@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primaria: #4f46e5;
+    --secundaria: #7c3aed;
+    --escuro: #0f172a;
+    --maisEscuro: #0a0f1c;
+    --claro: #e2e8f0;
+    --vidro: rgba(255, 255, 255, 0.1);
+
+}
+
+body {
+    background-color: var(--escuro);
+}
+
+.navegaçao {
+    position: fixed;
+    background: rgba(15, 23, 42, 0.8);
+    width: 100%;
+    z-index: 100;
+    top: 0;
+    padding: 1.5rem
+    marg
+  
+}
+
+
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+    justify-content: center
+}
+
+.brand {
+  font-weight: 700;
+  color: var(--claro);
+  letter-spacing: .3px;
+  margin-top: 2rem;
+  
+}
+
+.menu-link {
+    text-decoration: none;
+    color: var(--claro);
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem;
+}
+
+
+.menu-link::after {
+    content: '';
+    height: 2px;
+    width: 0;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, var(--primaria), var(--secundaria));
+    transition: width 0.5s ease;
+}
+
+.menu-link:hover::after {
+    width: 100%;
+}
+
+.cabeçalho {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 2;
+
+}
+
+/* Minha foto*/
+.foto-perfil {
+    width: 350px;
+    height: 350px;
+    box-shadow: 10px 10px 15px rgba(79, 70, 229, 0.3);
+    border-radius: 50%;
+    border: 4px solid var(--vidro);
+}
+/* subtilos da pagina sobre mim*/
+h1 {
+    padding: 2%;
+    font-size: 3.5rem;
+    color: var(--primaria);
+    font-weight: bold;
+}
+
+.cabeçalhosub {
+    font-size: 1.5rem;
+    color: var(--claro);
+}
+
+.cabeçalhosub1 {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--claro);
+}
+ 
+
+.sobre {
+    padding: 0;
+    
+}
+
+
+/* Palavra sobre*/
+.sobre-titulo {
+    padding: 2rem;
+    font-size: 2rem;
+    color: var(--secundaria);
+    text-align: center;
+    
+}
+
+.hobbies-titulo {
+    padding: 2rem; 
+    font-size: 2rem;
+    color: var(--secundaria);
+    text-align: center;
+    margin-top: 2rem;}
+
+/* Aonde está escrito tudo sobre mim*/
+.caixa {
+    color: #e2e8f0;
+    padding: 2rem;
+    max-width: 600px;
+    margin:  auto;
+    border-radius: 36px;
+    border: 1px solid var(--vidro);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+
+
+/* O texto que fala sobre mim */
+.paragrafo {
+    text-align: center;
+    color: var(--claro);
+    font-size: 1.2rem;
+}
+
+.meus-hobbies {
+    padding: 2rem;
+    color: var(--claro);
+    font-size: 1rem;
+}
+
+.projetos {
+    padding: 6rem 2rem;
+
+}
+
+.caixaprojetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.projetostitulo {
+    text-align: center;
+    font-size: 2rem;
+    color: white;
+    margin-bottom: 33px;
+}
+
+
+
+.projeto {
+    background: (255, 255, 255, 0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    border: 1px solid var(--vidro);
+    overflow: hidden;
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+.projeto:hover {
+    box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+    transform: translateY(-10px) scale(1.05);
+
+}
+
+.projeto-imagem {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.caixatextoprojeto {
+    padding: 1.5rem;
+}
+
+.infoprojeto {
+    color: rgba(226, 232, 240, 0.8);
+    line-height: 1.25rem;
+}
+
+.paragrafoprojeto {
+    color: rgba(226, 232, 240, 0.8);
+    margin-bottom: 10px;
+    padding: 20px;
+}
+
+
+/* Formulário */
+.contato {
+    padding: 6rem 2rem ;
+}
+
+.contato-titulo {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: var(--claro);
+}
+
+.formulario-contato {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.05) ;
+    backdrop-filter: blur(5px);
+    padding: 2rem;
+    border: 1px solid var(--vidro);
+    border-radius: 16px;
+}
+
+.campo-form {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    color: var(--claro);
+    border: 1
+}
+
+.grupo-form {
+    margin-bottom: 1.5rem;
+}
+
+.botao-form {
+    color: var(--claro);
+    background: linear-gradient(45deg, var(--primaria), var(--secundaria));
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+.timeline {
+  display: grid;
+  gap: 16px;
+  border-left: 2px dashed var(--border);
+  padding-left: 16px;
+  margin-bottom: 18px;
+}
+.timeline-item { position: relative; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 6px;
+  width: 10px; height: 10px;
+  background: var(--brand);
+  border-radius: 999px;
+  box-shadow: 0 0 0 3px rgba(37,99,235,.25);
+}
+
+.formaçao {
+    padding: 10rem;
+}
